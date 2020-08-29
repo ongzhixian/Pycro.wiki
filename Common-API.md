@@ -4,7 +4,7 @@ The idea behind common API is to have a set of APIs that identify certain inform
 
 Things that we are current concern with are:
 
-1. Machine UTC time
-2. Machine name
-3. Echo function
-4. Version
+1. Device UTC time (/api/common/utc)
+2. Machine name (/api/common/name)
+3. Echo function /api/common/echo
+4. Version (/api/common/version)
